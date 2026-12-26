@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://polaroid-gallery.framer.website/sitemap.xml
